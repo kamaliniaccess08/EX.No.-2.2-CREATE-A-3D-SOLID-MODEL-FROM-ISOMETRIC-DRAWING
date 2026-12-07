@@ -11,100 +11,116 @@ To create a 3Dmodel from the given isometric drawing using fusion 360 tool.
 3. 16 GB of RAM (integrated graphics recommend 1 GB or more)
 4. 2.5 Mbps or faster download; 500 Kbps or faster upload 
 
-## STEP-2:  Select the Sketch Plane
- Select the TOP (XY) Plane
 
-## STEP-3: Create a Sketch 
-1.  Select Sketch > Rectangle > Center Rectangle.
-2.  Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.  Click once to begin placing the rectangle.
-4.  Type the Tab button and enter the values 56 mm and 18mm for the width and height respectively.
-5.  Select Sketch > Arc > Center point arc.
-6.  Click again to place the value (Both end of the sketch). You should see the cursor snap to this location
-7.  Type the Tab button and enter the values R 18mm
-8.  Select Sketch > circle > Center point circle.
-9.  Click again to place the value (Both side of the sketch). You should see the cursor snap to this location
-10. Type the Tab button and enter the values dia 16mm
-11. Click again to place the sketch.
-12. Click Finish Sketch after completing.
+Step 1: Starting a New Design 
+1. Open Autodesk Fusion 360 and create a new design file. 2. Select the New Sketch option to begin the modelling process. 3. Choose the Top Plane as the sketching surface. 
 
-## STEP-4: Extrude Sketch in XY Plane
-1.	Select Extrude.
-2.	Select the sketch.
-3.	Click again to place the value.
-4.	Type in the value of 8mm. 
-5.	Press ENTER to accept the value.
+![image alt](
+Step 2: Creating the Slot Profile 
+1. Select the Slot tool from the Create menu.
+2. Choose the Center-to-Center Slot option. 
+3. Draw a slot with a center-to-center distance of 56 mm and a radius of 18 mm. 
+4. Click Finish Sketch to complete the profile. 
 
-## STEP-5:  Start the sketch command
-   Select Sketch > Create Sketch.
+![image alt](
 
-## STEP-6: Select the Sketch Plane
-	Select the TOP SURFACE of the 3D block 
-  
-## STEP-7: Create a RECTANGLE 
-1.	Select Sketch > RECTANGLE  > CENTER RECTANGLE.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the RECTANGLE.
-4.	Type the Tab button and enter the values 40mm and 10mm for the width and height respectively
-5.	Click again to place the RECTANGLE.
-6.	Click Finish Sketch after completing.
 
-## STEP-8:  Extrude RECTANGLE 
-1.	Select Extrude.
-2.	Select the Rectangle sketch.
-3.	Click again to place the value.
-4.	Type in the value of 32mm. 
-5.	Press ENTER to accept the value.
+Step 3: Extruding the Slot 
+1. Select the completed slot profile. 
+2. Apply the Extrude command and set the extrusion distance to 8 mm. 
 
-## STEP-9: Create a TRIANGLE 
-1.	Select Sketch > TRIANGLE > CENTER TRIANGLE .
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the TRIANGLE.
-4.	Type the Tab button and enter the values 32mm and 12mm for the width and height respectively
-5.	Click again to place the TRIANGLE.
-6.	Click Finish Sketch after completing.
+![image alt](
 
-## STEP-10:  Extrude TRIANGLE
-1.	Select Extrude.
-2.	Select the TRIANGLE sketch.
-3.	Click again to place the value.
-4.	Type in the value of 6mm in both direction option. 
-5.	Press ENTER to accept the value.
 
-## STEP-11: Create a PENTAGON 
-1.	Select Sketch > polygon > circumscribed polygon.
-2.	Now hover over the origin (center) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the polygon.
-4.	Type the Tab button and enter the values 40mm and 30mm, for the width and height respectively and Choose 3 Side
-5.	Click again to place the polygon.
-6.	Click Finish Sketch after completing.
+3. Confirm the operation to create the base structure.
 
-## STEP-12: Extrude PENTAGON
-1.	Select Extrude.
-2.	Select the PENTAGON sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm. 
-5.	Press ENTER to accept the value.
+Step 4: Creating the Side Holes 
+1. Start a new sketch on the top face of the slot. 
+2. Draw two circles of 16 mm diameter, one at each end of the slot.
+3. Finish the sketch and use the Extrude command to create the holes.
 
-## STEP-13: Create a CIRCLE 
-1.	Select Sketch > CIRCLE > CENTER CIRCLE.
-2.	Now hover over the origin (Pentagan end side) of the sketch. You should see the cursor snap to this location.
-3.	Click once to begin placing the CIRCLE.
-4.	Type the Tab button and enter the value DIA 30mm and 20mm, inner and outer diameter respectively .
-5.	Click again to place the circle.
-6.	Click Finish Sketch after completing.
+![image alt](
 
-## STEP-14:  Extrude CIRCLE 
-1.	Select Extrude.
-2.	Select the pentogan sketch.
-3.	Click again to place the value.
-4.	Type in the value of 10mm on both side. 
-5.	Press ENTER to accept the value.
 
-## INPUT:
-![image](https://user-images.githubusercontent.com/113594316/198523331-05ace360-502b-4569-b9b4-31c60e3cd554.png)
+Step 5: Constructing the Main Rectangle 
+1. Select the top surface of the base and create a new sketch.
+2. Use the Two-Point Rectangle tool to draw a rectangle at the centre. 
+
+![image alt](
+
+
+3. Set its length to 40 mm and breadth to 10 mm. 
+4. Finish the sketch and extrude the rectangle by 32 mm.
+
+![image alt](
+
+
+Step 6: Creating the Second Rectangular Feature 
+1. Select the top view of the newly created rectangular portion.
+2. Start another sketch and locate the centre of the existing rectangle. 
+3. Draw the required rectangular profile with a dimension of 12 mm.
+4. Extrude the profile to a height of 32 mm.
+
+![image alt](
+
+
+Step 7: Applying Chamfer 
+1. Select the Chamfer tool from the Modify menu. 
+
+![image alt](
+
+
+2. Choose the required rectangular edges for chamfering. 3. Apply the chamfer operation to form the required triangular shaped section. 
+Step 8: Creating the Connecting Profile 
+1. Select the top face of the first rectangular 
+feature. 2. Draw a straight line of 32 mm through 
+the centre. 
+
+![image alt](
+
+
+3. At the endpoint, construct another line measuring 30 mm. 4. Connect both ends of the 30 mm line to the corresponding ends of the rectangle. 
+Step 9: Extruding the Connecting Shape 
+1. Select the closed profile formed by the connecting lines. 2. Use the Extrude command and enter a distance of -32 mm.
+
+![image alt](
+
+
+3. Confirm the operation to create the downward extrusion. Step 10: Adding the Central Circular Feature 
+1. Locate the centre of the newly created profile. 
+2. Draw a circle with a diameter of 30 mm. 
+
+![image alt](
+
+
+3. Extrude the circular profile in the downward direction by -32 mm.
+
+![image alt](
+
+
+Step 11: Creating the Final Circular Profile 
+1. Select the top face of the extruded circular portion and start a new sketch. 
+2. Draw two concentric circles with diameters of 30 mm and 20 mm. 3. Finish the sketch and select the outer circular region. 4. Extrude
+the outer profile by 10 mm. 
+Step 12: Completing the 3D Model 
+1. Check all the created features, holes and extruded portions. 2. Ensure that the required geometry is properly formed. 3. Save the completed 3D design. 
+Step 13: Preparing the Technical Drawing 
+1. Open the Drawing workspace from the completed model. 2. Select the ISO standard for the drawing sheet. 3. Insert the required isometric representation.
+
+![image alt](
+
+
+Step 14: Generating Projected Views 
+1. Select the Projected View command. 
+2. Generate the Front View, Right View and Top View. 3. Arrange the views properly on the drawing sheet. 
+Step 15: Applying Dimensions 
+1. Use Linear Dimensions to indicate the required lengths. 2. Add Diameter and Radius dimensions to the circular features. 3. Complete the technical drawing by placing all necessary measurements. 
 
 Output:
+
+![image alt](
+
+![image alt](
 
 ## RESULT: 
 Thus, the 3D model is created from given isometric drawing.
